@@ -16,9 +16,9 @@ You can visit the website [here](https://dionkill.github.io/ps4-linux-tutorial/)
  </picture>
 </a>
 
-## Kernel source and AI
+## Kernel source
 
-The kernel is at https://gitlab.com/rmuxnet/linux. Check the latest release before you write a patch.
+The kernel is at https://gitlab.com/rmuxnet/linux.
 
 Do not use AI to write kernel patches against old source. It does not know the console and it cannot test on hardware. Credit the kernel developers if you build on their work.
 

@@ -3,12 +3,11 @@ And you're done! If this guide was helpful, you can star it on GitHub and share 
 
 Now go forth, spread misinformation online.
 
-<img src="/misinformation.jpg" width="50%">
+<img src="/misinformation.jpg" width="33%">
 
 > [!TIP]
-> I highly recommend continuing to the ["Post Installation" setup](/postinstall), to change language and download more RAM!
-
-> [!NOTE]
+> I highly recommend continuing to the ["Post Installation" setup](/postinstall), to use your controller on Linux, download more RAM, change language, passwords and much more!
+>
 > For any problems, [check the issues page](/issues)!
 
 ## Credits
@@ -61,7 +60,7 @@ If you want, you can check out their repos:
 
 Thank you all so much for making this possible.
 
-### A quick note
+### A final note
 This scene only survives if we keep things **open and clean**. Everything you see here is free, open source, and battle-tested by the community. When you contribute to docs, kernels, distros, tools, keep it that way: public source code, no closed blobs, no bloated gatekeeping. If it's not open, the scene ends up shit, like it always did in the past.
 
 If there is something this guide is missing or got wrong, [open an issue](https://github.com/DionKill/ps4-linux-tutorial/issues) and help make it better!

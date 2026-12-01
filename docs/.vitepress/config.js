@@ -46,10 +46,18 @@ export default defineConfig({
         items: [
           { text: 'Key Information', link: '/information' },
           { text: 'Revisions and Southbridges', link: '/revisions' },
-          { text: '⌨️ Setup', link: '/setup' },
-          { text: '📁 Files', link: '/files' },
+          { text: 'Setup', link: '/setup' },
           {
-            text: '💿 Choose your Install',
+            text: 'Files',
+            collapsed: true,
+            items: [
+              { text: 'Kernels', link: '/kernels' },
+              { text: 'Distros', link: '/distros' },
+              { text: 'Initramfs', link: '/initramfs' },
+            ],
+          },
+          {
+            text: 'Choose your Install',
             collapsed: true,
             items: [
               { text: 'Installation Methods', link: '/installation' },
@@ -63,6 +71,7 @@ export default defineConfig({
               { text: 'Manual External Installation', link: '/external-installation-manual' },
             ]
           },
+          { text: 'Pair your controller', link: '/controller-pairing' },
           { text: 'Ending', link: '/ending' },
         ]
       },

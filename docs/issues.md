@@ -14,7 +14,7 @@ It shows when booting up before installing, don't worry as it's normal because t
 ::: details Newroot error - `mount -o ro /newroot failed`
 If this happens, these are possible causes:
 
-1. The initramfs you are using is not the correct one. Use the current initramfs-ps4 from the [files page](/files#initramfs), it's one file for every install method and southbridge.
+1. The initramfs you are using is not the correct one. Use the current initramfs-ps4 from the [initramfs page](/initramfs), it's one file for every install method and southbridge.
 2. The installer can't find the `distro.tar.xz`file. Check that the name and location are correct.
 3. You are using different payloads than the one mentioned on the guide. Those will not work on modern distros and are known to have issues, therefore they are incompatible with this guide.
 
@@ -67,7 +67,7 @@ However, if it keeps happening, and the console gets stuck on a white LED instea
 ::: details Wi-Fi and/or Bluetooth don't work
 Again this should be fixed, otherwise keep on reading.
 
-Some consoles (for example Baikal) use a MediaTek MT7668 Wi-Fi and Bluetooth chip. It works on current kernels. If Wi-Fi or Bluetooth don't work, make sure you use a current kernel from the [files page](/files).
+Some consoles (for example Baikal) use a MediaTek MT7668 Wi-Fi and Bluetooth chip. It works on current kernels. If Wi-Fi or Bluetooth don't work, make sure you use a current kernel from the [kernels page](/kernels).
 
 Try feeRnt's kernels, hopefully one of them will work for you.
 :::

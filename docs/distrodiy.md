@@ -12,6 +12,9 @@ If you don't trust people on the internet (and rightfully so), you may want to p
 ## Preamble - why is this necessary?
 The community, as we've established before, is divided: there's the french (that nobody understands), there's people who want to work for real, but in the end none of them work together. So, even after almost 10 years, we still haven't seen these patches merged onto the original projects. Bruh.
 
+> [!NOTE]
+> A window manager uses less RAM and CPU than a full desktop. mangoWM is a good default on the PS4, and sway or labwc work too. Add only the apps you need.
+
 ## Requirements
 In order to port a distro on the PS4, you will need the following:
 - A distro of your choice

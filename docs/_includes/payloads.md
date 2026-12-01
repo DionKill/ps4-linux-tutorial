@@ -5,19 +5,10 @@ After that, either launch your payload with a payload website to load them, or u
 > Do not use GoldHEN version v2.4b18.8, [update it](https://ko-fi.com/s/407bb9c94a)!
 
 > [!TIP]
-> Remember that the amount of VRAM you allocate is taken from your system memory!
-> For a 2GB of VRAM payload, you'd have 8-2 = 6GB of remaining system RAM!
-> You aren't creating memory out of thin air!
+> It's highly suggested to use the only payload shown (512MB), as since kernel 7.3.4, Dynamic VRAM Allocation (GTT) is enabled and there is no more reason to use any other payloads out there.
 >
 > <img src="/screenshots/trash-statement.png" width="33%">
 
-> [!TIP]
-> Use the `512MB` VRAM payload everywhere. Since kernel 7.3.4, VRAM is managed dynamically, so the payload size no longer caps what games can use.
-
-::: details For servers
-Server payloads are available in `32MB`, `64MB`, `128MB`, `256MB` and `512MB` VRAM variants.
-Use the `512MB` variant everywhere. The `32MB` and `64MB` variants can cause display issues on some setups.
-:::
 ### Payload website hosts
 
 ::: details Firmware <Badge type="tip" text="5.05 - 14.02" />
@@ -27,8 +18,7 @@ Follow these steps:
 - Scroll down with your right thumbstick, mouse, or keyboard
 - Select Linux tab at the top right
 	- Wait for the cache to finish installing!
-- Load your desired payload
-	- If you use the PS4 as a server after installation, switch to one of the server payloads for more system RAM.
+- Load the payload
 
 <img src="/screenshots/webkitty-1.jpg" width="75%">
 <img src="/screenshots/webkitty-2.jpg" width="75%">
@@ -40,7 +30,7 @@ If you so desire, or you can't launch it from the web browser for some reason, i
 In order to do that, you need to download them [here](https://github.com/ArabPixel/WebKitty/tree/main/includes/payloads/Linux). Alternatively you can get the source code [here](https://github.com/ArabPixel/ps4-linux-loader) and build payloads yourself.
 
 > [!TIP]
-> Use the payloader built into GoldHEN. We do not suggest Payload Guest.
+> Use the payloader built into GoldHEN. We do not suggest Payload  or other methods.
 
 #### Local payloads setup (GoldHEN payloader)
 - Extract from the ELF folders
