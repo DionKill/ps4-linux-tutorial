@@ -3,7 +3,9 @@
 If you wish to update your kernel within PS4 Linux, here's how to do it.
 
 > [!WARNING]
-> Read the script before you run it as root. It doesn't check your southbridge. Right now the only release is for Aeolia and Belize, so don't use it on Baikal.
+> Read the script before you run it as root. It does not check your southbridge, so pick the right asset.
+
+Current releases use one kernel for Aeolia, Belize and Baikal. Some bugs remain, check the [issues page](/issues).
 
 1. Download the script:
 

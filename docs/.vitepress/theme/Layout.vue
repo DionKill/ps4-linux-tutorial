@@ -1,6 +1,8 @@
 <script setup>
 import DefaultTheme from 'vitepress/theme'
 import { onMounted } from 'vue'
+import DiscordBar from './components/DiscordBar.vue'
+import DiscordBanner from './components/DiscordBanner.vue'
 
 const { Layout } = DefaultTheme
 
@@ -110,6 +112,12 @@ onMounted(() => {
 
 <template>
   <Layout>
+    <template #layout-top>
+      <DiscordBar />
+    </template>
+    <template #home-hero-after>
+      <DiscordBanner />
+    </template>
     <template #nav-bar-content-after>
       <div id="multilang"></div>
     </template>

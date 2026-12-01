@@ -242,7 +242,7 @@ In the past there were overclocked kernels, but alas they don't make them anymor
 
 Do not go and download an older kernel to try as they don't work anymore either!
 ## Hardware video (decode, encode, streaming)
-The Strawberry 7.3.3 kernel turns on the PS4 video engines: UVD for decode and VCE for encode. This works on every PS4: fat, slim and Pro, on Aeolia, Belize and Baikal.
+The Strawberry 7.3.x kernel turns on the PS4 video engines: UVD for decode and VCE for encode. This works on Slim and Pro consoles, and on later fat models. Launch Aeolia consoles do not have hardware transcoding for now, because Linux loads only the newer UVD firmware image.
 
 This means video playback, screen recording and game streaming can use the hardware instead of the weak CPU.
 
@@ -305,6 +305,28 @@ sudo ufw allow from 192.168.1.0/24 to any port 47998:48010 proto udp
 
 Then open `https://<your-ps4-ip>:47990` in a browser, create a login, and add your phone or PC in Moonlight with the PIN it shows. In Moonlight, use H.264, the PS4 can't encode HEVC or AV1.
 :::
+
+## Desktop choice
+
+A full desktop is heavy for the PS4 CPU. A window manager is lighter.
+
+- mangoWM: dwl based Wayland compositor, tiling and small.
+- sway: i3 style tiling on Wayland.
+- labwc: openbox style stacking on Wayland.
+
+If you want a full desktop, Xfce or LXQt are the lightest common options.
+
+mango can drive 120 Hz on a display that supports it.
+
+<img src="/desktop-fastfetch.jpg" alt="fastfetch on a PS4 slim running mango" width="66%">
+
+## Use it as a home server
+
+The PS4 makes a decent home server for the price. A Minecraft server or a SA-MP server runs well, and the console is small and cheap to leave on.
+
+Use a server kernel and the `512MB` VRAM payload. Internal installs are fine too. The CCP hardware crypto handles the internal HDD encryption, so it does not eat CPU cycles.
+
+Wake on LAN is the next step. Then the Minecraft server can be turned on only when someone needs it.
 
 ## Install more applications
 To play games, these are the recommended softwares:

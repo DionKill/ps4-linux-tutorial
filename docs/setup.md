@@ -10,7 +10,7 @@ In a nutshell, you'll need:
 - An internet connection
 - One or more USB drives (depends on installation method)
 	- If you want to install to an external drive, you can use a USB pendrive or HDD
-	- It's recommended to have a SATA SSD and a SATA to USB adapter (preferably one that supports UAS).
+	- It's recommended to have a SATA SSD and a SATA to USB adapter. UAS is used on Aeolia and Belize. On Baikal, USB 3 drives run without UAS for now.
 - Ability to read and follow instructions
 	- You'll know this if you've read the [Key Information](/information) page.
 - Patience

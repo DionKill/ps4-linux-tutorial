@@ -1,6 +1,12 @@
 # Installation issues
 During the installation, things can fail. Most of this stuff is undocumented too. There's dozens of posts online where people don't even get a response. We will hopefully fix these problems. If not, write on the forums or on the PS4 Linux Discord.
 
+## Known limitations
+
+- Suspend and hibernate do not work yet. Suspend is planned after the Pro and Slim display work.
+- On Pro, some rendering bugs remain and Vulkan is still being fixed.
+- GPU and CPU clock control is planned for server kernels. General kernels stay at maximum performance.
+
 ::: details Root error `The "root" variable is empty, set to false or zero but shouldn't be`
 It shows when booting up before installing, don't worry as it's normal because there is no installed system it can boot. You can proceed with the installation.
 :::
@@ -27,7 +33,7 @@ If the installer can't find the USB device, you have two options:
 There are a lot of undocumented issues. Or, if they are documented, I couldn't even find them because no search engine indexed those pages or they are in a foreign language.
 
 ::: details Black/gray screen or "no signal"
-Since the 6.18 kernels, display issues should mostly be fixed, so if you can use a newer 7.x one instead, please do. Monitor hotplugging works on 7.3.3.
+Since the 6.18 kernels, display issues should mostly be fixed, so if you can use a newer 7.x one instead, please do. Monitor hotplugging works on 7.3.x.
 
 If you get a black screen right after running the Linux payload, try another TV first. If that doesn't help, try this trick: boot back into the game OS (you'll have to, to run the Linux payload again anyways), run the payload and wait for it to go fully black, then turn your TV or monitor off and back on quickly. You should get a signal in the end.
 

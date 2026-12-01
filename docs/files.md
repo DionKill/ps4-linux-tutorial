@@ -19,12 +19,13 @@ LTO is a topic of debate, but both ThinLTO and FullLTO are good options.
 ### Kernel list
 These are normal general-use kernels with additional patches to make them work properly on the PS4.
 
+> [!TIP]
+> Check the [GitLab releases](https://gitlab.com/rmuxnet/linux/-/releases) before you build or patch a kernel. The change may already be in the latest release. Do not base work on an old fork.
+
 | Kernel Download                                                                                           | Compatible Southbridges | Source Code                                         | Extra info                                                                                                                                              |
 | --------------------------------------------------------------------------------------------------------- | ----------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [7.3.4](https://gitlab.com/rmuxnet/linux/-/releases)<br>*Recommended*                                     | Aeolia, Belize, Baikal  | [GitLab](https://gitlab.com/rmuxnet/linux)          | All 4 profiles, FullLTO.<br>**General**: desktop/gaming, default.<br>**Server**: headless.<br>**SlopMax**: General + KVM.<br>**Slopium**: Server + KVM. |
-| [7.1.7](https://gatto.fae5.de/archive/kernels/strawberry/aeolia/7.1.7/bzImage)<br>*Mirror*                | Aeolia, Belize          | [GitLab](https://gitlab.com/rmuxnet/linux)          | An earlier strawberry release, worth a try if 7.3.3 isn't working for you.                                                                              |
-| [7.1.3](https://gatto.fae5.de/archive/kernels/strawberry/aeolia/7.1.3/bzImage)<br>*Mirror*                | Aeolia, Belize          | [GitLab](https://gitlab.com/rmuxnet/linux)          | Another earlier Strawberry release, works better than 7.1.7 on some systems.                                                                            |
-| [7.0.8](https://gatto.fae5.de/archive/kernels/strawberry/baikal/7.0.8/bzImage)<br>*Mirror*                | Baikal                  | [GitLab](https://gitlab.com/rmuxnet/linux)          | Just a mirror of the FullLTO version for baikal.                                                                                                        |
+| [7.3.3](https://gitlab.com/rmuxnet/linux/-/releases/v7.3.3)<br>*Fallback* | Aeolia, Belize, Baikal | [GitLab](https://gitlab.com/rmuxnet/linux) | Use if 7.3.4 has a problem on your console. |
 | [6.15.4](https://github.com/feeRnt/ps4-linux-12xx/releases/tag/v6.15.4__crashnt-4.8.3)                    | Aeolia, Belize          | [GitHub](https://github.com/feeRnt/ps4-linux-12xx/) | The base layer that Strawberry was built on. Still updated, and recommended for users experiencing issues with newer kernels.                           |
 | [5.15.15](https://github.com/feeRnt/ps4-linux-12xx/releases/tag/v5.15.15__obsidianx-4.0) <br> Belize Ver. | Belize                  | [GitHub](https://github.com/feeRnt/ps4-linux-12xx/) | Same as above. Might provide better performance than 6.15.4.                                                                                            |
 
@@ -33,7 +34,7 @@ These are normal general-use kernels with additional patches to make them work p
 If you are using the PS4 as a server, use these instead of the normal desktop-oriented builds when available.
 
 > [!TIP]
-> Pair server kernels with the `128MB` server payload unless you have a specific reason not to.
+> Pair server kernels with the `512MB` VRAM payload. Kernel 7.3.4 manages VRAM dynamically, so the payload size no longer caps what the system can allocate.
 
 | Kernel Download                                                       | Compatible Southbridges | Source Code                                | Extra info                                                     |
 | --------------------------------------------------------------------- | ----------------------- | ------------------------------------------ | -------------------------------------------------------------- |
@@ -71,6 +72,8 @@ Honestly there's a neptillion distros... If you're indecisive, click on all the 
 
 > [!TIP]
 > Arch based distros are recommended due to ease of update for drivers as the hardware is really peculiar.
+>
+> A window manager uses less RAM and CPU than a full desktop. mangoWM is a good default on the PS4, and sway or labwc work too. Add only the apps you need.
 
 
 ::: details Read more here
@@ -98,7 +101,6 @@ Distros primarily intended for use as a server (No included Desktop Environment,
 
 | Distro Download                                                  | Port credits                                  | Info                                                                                                                                                                   |
 | ---------------------------------------------------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [thebe-server (Arch)](https://gatto.fae5.de/thebe-rootfs.tar.xz) | [GattoDev](https://gitlab.com/GattoDev-debug) | Default password is `ps4`, it's required to change it after the first login. pacman must be initialized with `pacman-key --init` and `pacman-key --populate archlinux` |
 
 ::: details More distros
 Here are the distros that we can't recommend anymore, as they have been superseded, or haven't had any major updates in a while.
