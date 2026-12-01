@@ -18,3 +18,6 @@ You'll have to create or modify the `bootargs.txt` file, [more info here](/legac
    - Write `rd.btsync`.
 6. Boot back into Linux. Make sure BlueTooth is discoverable in settings.
 7. Press the `PS` button. Controller should successfully connect without needing to pair again. Now it should work in both PS4 and Linux.
+
+## Post install setup
+Next, we'll focus on additional post installation things. They are all optional but recommended.

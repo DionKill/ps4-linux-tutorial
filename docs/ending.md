@@ -7,7 +7,7 @@ Now go forth, spread misinformation online.
 <img src="/misinformation.jpg" width="33%">
 
 > [!TIP]
-> I highly recommend continuing to the ["Post Installation" setup](/postinstall), to use your controller on Linux, download more RAM, change language, passwords and much more!
+> I highly recommend continuing to the ["Controller Pairing Fix"](/controller-pairing) and ["Post Installation" setup](/postinstall), to use your controller on Linux, download more RAM, change language, passwords and much more!
 >
 > For any problems, [check the issues page](/issues)!
 

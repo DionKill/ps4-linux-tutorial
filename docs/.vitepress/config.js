@@ -78,7 +78,7 @@ export default defineConfig({
         text: '💜 Post Installation',
         collapsed: false,
         items: [
-          { text: 'Wireless controller fix', link: '/controller-pairing' },
+          { text: 'Controller Pairing Fix', link: '/controller-pairing' },
           { text: 'Post install setup', link: '/postinstall' },
           { text: 'Updating the Kernel', link: '/updating-kernel' },
           { text: 'Common issues', link: '/issues' }
