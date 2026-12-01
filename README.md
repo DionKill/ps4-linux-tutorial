@@ -16,6 +16,12 @@ You can visit the website [here](https://dionkill.github.io/ps4-linux-tutorial/)
  </picture>
 </a>
 
+## Kernel source and AI
+
+The kernel is at https://gitlab.com/rmuxnet/linux. Check the latest release before you write a patch.
+
+Do not use AI to write kernel patches against old source. It does not know the console and it cannot test on hardware. Credit the kernel developers if you build on their work.
+
 ## Building the repo
 To build the repo, clone the repo, then, run the commands you find at the [VitePress quickstart](https://vitepress.dev/guide/getting-started).
 

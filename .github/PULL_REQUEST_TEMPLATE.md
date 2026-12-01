@@ -12,6 +12,8 @@ The problems, fixes, or enhancements that this commit includes:
 - [ ] Have been tested (if this explains a fix, it should be proven to work)
 - [ ] Maintain the guide's fun and giggles mood (if applicable)
 
-AI disclosure:
-- [ ] This PR was generated COMPLETELY by an AI agent (Claude Code, ChatGPT, etc.)
-  - AI can be used to help explain how to setup the project (Vitepress, Markdown, setting up the environment etc.), but if the entire content was written by AI it must be checked.
+AI use:
+- [ ] I used AI to help write this change, and I checked the result myself
+- [ ] I tested the page locally
+
+AI-generated PRs that were not checked are closed. This repo is for the guide. Kernel patches go to https://gitlab.com/rmuxnet/linux, and you must check the latest release first.
