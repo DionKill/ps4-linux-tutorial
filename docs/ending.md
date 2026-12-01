@@ -1,3 +1,4 @@
+
 # Finishing up
 And you're done! If this guide was helpful, you can star it on GitHub and share it!
 
@@ -59,6 +60,28 @@ If you want, you can check out their repos:
 	- For their help with up-to-date mesa package repos on Arch and more.
 
 Thank you all so much for making this possible.
+
+## What is next (from rmux)
+I (rmux) am getting a PS4 Pro to fix the remaining Pro and Slim display issues and more.
+
+After the display work, the plan is:
+- suspend
+- Vulkan on Pro
+- closer to stock OrbisOS performance, and better where possible
+- reworked kernel configs. Server kernels will get GPU and CPU clock control, plus CPU idle states (P-states and C-states), so the console can stay on for a long time without wasting power. General kernels keep maximum performance.
+
+### Before you patch anything
+The kernel source is on [GitLab](https://gitlab.com/rmuxnet/linux). Check the latest release before you write a patch. The change may already be there.
+
+Do not use AI to write kernel patches or tools against old source. An AI agent does not understand the PS4, even with a kernel dump in front of it. It cannot test on the console. You will duplicate work that is already done, or ship something that does not boot.
+
+Most of the AI patch sets we see are useless. They add thousands of lines for a feature that fits in a few hundred, copy old code without credit, and the author clearly does not know how to integrate the change. A 4K build that offers one mode is not 4K support. The linux-psx series is 63 patches, compile-tested only, and its UVD experiment is 3601 lines against 197 in the official kernel. I have 5 years of coding experience across different hardware and scopes, and that is how I can tell.
+
+If you cannot test on real hardware, do not send the slop.
+
+If you build a project on top of this kernel, credit the kernel developers. They did almost all of the work. Do not rename the kernel and call it your own.
+
+Bug reports need your CUH model, your southbridge and dmesg. Without them, nobody can help.
 
 ### A final note
 This scene only survives if we keep things **open and clean**. Everything you see here is free, open source, and battle-tested by the community. When you contribute to docs, kernels, distros, tools, keep it that way: public source code, no closed blobs, no bloated gatekeeping. If it's not open, the scene ends up shit, like it always did in the past.

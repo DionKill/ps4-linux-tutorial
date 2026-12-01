@@ -71,7 +71,6 @@ export default defineConfig({
               { text: 'Manual External Installation', link: '/external-installation-manual' },
             ]
           },
-          { text: 'Pair your controller', link: '/controller-pairing' },
           { text: 'Ending', link: '/ending' },
         ]
       },
@@ -79,6 +78,7 @@ export default defineConfig({
         text: '💜 Post Installation',
         collapsed: false,
         items: [
+          { text: 'Wireless controller fix', link: '/controller-pairing' },
           { text: 'Post install setup', link: '/postinstall' },
           { text: 'Updating the Kernel', link: '/updating-kernel' },
           { text: 'Common issues', link: '/issues' }

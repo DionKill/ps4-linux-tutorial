@@ -1,4 +1,4 @@
-# Pair your controller
+# Pair your controller to work both on OrbisOS and Linux
 Once you've installed Linux, you can pair your DualShock 4 controller automatically. This allows you to not have to deal with the awful pairing thing every time you change OS.
 
 ## Use Dualshock in both Linux and Orbis
