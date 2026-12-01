@@ -16,9 +16,6 @@ The newest kernels are already built with all the necessary patches to make the 
 LTO is a topic of debate, but both ThinLTO and FullLTO are good options.
 :::
 
-> [!TIP]
-> Check the [GitLab releases](https://gitlab.com/rmuxnet/linux/-/releases) before you build or patch a kernel. The change may already be in the latest release. Do not base work on an old fork.
-
 | Kernel Download                                                                                           | Compatible Southbridges | Source Code                                         | Extra info                                                                                                                                              |
 | --------------------------------------------------------------------------------------------------------- | ----------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [7.3.4](https://gitlab.com/rmuxnet/linux/-/releases)<br>*Recommended*                                     | Aeolia, Belize, Baikal  | [GitLab](https://gitlab.com/rmuxnet/linux)          | All 4 profiles, FullLTO.<br>**General**: desktop/gaming, default.<br>**Server**: headless.<br>**SlopMax**: General + KVM.<br>**Slopium**: Server + KVM. |

@@ -39,6 +39,9 @@ sudo pacman -S libdrm-ps4 lib32-libdrm-ps4 mesa-ps4 lib32-mesa-ps4 xf86-video-am
 The `lib32-*` packages need the `[multilib]` repository enabled in `pacman.conf`.
 
 #### Other distros / Compiling your own
+> [!TIP]
+> Check the [GitLab releases](https://gitlab.com/rmuxnet/linux/-/releases) before you build or patch a kernel. The change may already be in the latest release. Do not base work on an old fork.
+
 - The `mesa`, `libdrm`, and `xf86-video-amdgpu` packages compiled with patches for the PS4.
 	- It is necessary to compile 32-bit versions of the `mesa` and `libdrm` packages as well.
 - Appropriate patch files can be found in: [ps4-video-archlinux](https://github.com/DionKill/ps4-video-archlinux)
