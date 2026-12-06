@@ -3,7 +3,7 @@
 ## Initramfs
 This is the rescue shell that boots your Linux installer/installation. Think of it as GRUB, but more basic.
 
-You can download the new and improved Thebe-Initramfs [here](https://gitlab.com/GattoDev-debug/thebe-initramfs/-/releases).
+You can download the new and improved Thebe-Initramfs [here](https://gitlab.com/vanillitefroyo/thebe-initramfs/-/releases).
 
 ::: details More information and other initramfses
 The new "Thebe-initramfs" does work, and it's the one in the link above.
