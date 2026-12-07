@@ -1,27 +1,29 @@
 // @ts-check
 import { defineConfig } from 'vitepress'
 
+const hostname = 'https://dionkill.github.io/ps4-linux-tutorial'
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "PS4 Linux Tutorial",
   description: "A simple and modern guide on how to install Linux on PS4 systems.",
+
   base: "/ps4-linux-tutorial/",
   cleanUrls: true,
+
   sitemap: {
-    hostname: 'https://dionkill.github.io/ps4-linux-tutorial/'
+    hostname: `${hostname}/`
   },
 
-  transformPageData(pageData) {
+  transformHead({ pageData }) {
     const canonicalUrl = `${hostname}/${pageData.relativePath}`
     .replace(/index\.md$/, '')
     .replace(/\.md$/, '')
 
-    pageData.frontmatter.head ??= []
-    pageData.frontmatter.head.push([
-      'link',
-      { rel: 'canonical', href: canonicalUrl }
-    ])
-  }
+    return [
+      ['link', { rel: 'canonical', href: canonicalUrl }]
+    ]
+  },
 
   locales: {
     root: {
