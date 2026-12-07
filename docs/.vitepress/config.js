@@ -11,6 +11,18 @@ export default defineConfig({
     hostname: 'https://dionkill.github.io/ps4-linux-tutorial/'
   },
 
+  transformPageData(pageData) {
+    const canonicalUrl = `${hostname}/${pageData.relativePath}`
+    .replace(/index\.md$/, '')
+    .replace(/\.md$/, '')
+
+    pageData.frontmatter.head ??= []
+    pageData.frontmatter.head.push([
+      'link',
+      { rel: 'canonical', href: canonicalUrl }
+    ])
+  }
+
   locales: {
     root: {
       label: 'English',
