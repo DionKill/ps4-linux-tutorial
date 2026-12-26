@@ -27,15 +27,6 @@ Every console has a different southbridge, and all three are supported since the
 <!-- @include: /_includes/min-firm-ver.md -->
 :::
 
-## Video guide (optional)
-
-> [!TIP]
-> If you prefer a video guide, I recommend Modded Warfare's on YT.
-> 
-> As is the nature with videos, it may not be up to date with the content here.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/KW_lRyXQcb8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ## Important places
 Here are some links you'll probably find useful. You can come back to them if needed.
 1. Discord
